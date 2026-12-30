@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title">
+  <title id="title">Lumen, a teal desk-lamp character with a leaning shade</title>
+  <defs>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFDA57"/>
+      <stop offset="100%" stop-color="#FFC61C"/>
+    </linearGradient>
+    <radialGradient id="contact" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#14312F" stop-opacity="0.24"/>
+      <stop offset="70%" stop-color="#14312F" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#14312F" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g id="ground">
+    <rect width="512" height="512" fill="url(#ground)"/>
+  </g>
+
+  <g id="contact-shadow">
+    <ellipse cx="248" cy="436" rx="152" ry="27" fill="url(#contact)"/>
+  </g>
+
+  <g id="body">
+    <!-- base: heavy, slightly wider at the foot -->
+    <path d="M160 398C154 384 168 372 190 370H334C356 372 370 384 364 398L358 416C356 426 346 432 332 432H192C178 432 168 426 166 416Z"
+          fill="#2E7D7A" stroke="#14312F" stroke-width="3" stroke-linejoin="round"/>
+    <!-- base shadow, hugging the left contour -->
+    <path d="M190 370C168 372 154 384 160 398L166 416C168 426 178 432 192 432H216C196 430 184 420 182 404C180 390 186 377 200 371Z"
+          fill="#1F5E5C"/>
+    <!-- base seam and top light -->
+    <path d="M178 404H346" stroke="#1F5E5C" stroke-width="2.5" stroke-linecap="round" opacity="0.5"/>
+    <rect x="300" y="374" width="58" height="9" rx="4.5" fill="#3FA39B" opacity="0.55"/>
+    <circle cx="200" cy="388" r="7" fill="#F26B5E" stroke="#14312F" stroke-width="2"/>
+  </g>
+
+  <g id="arms">
+    <!-- shadow copies first, offset down-left -->
+    <path d="M245 374L211 270" stroke="#1F5E5C" stroke-width="24" stroke-linecap="round" fill="none"/>
+    <path d="M211 272L291 206" stroke="#1F5E5C" stroke-width="24" stroke-linecap="round" fill="none"/>
+    <path d="M250 372L216 268" stroke="#2E7D7A" stroke-width="24" stroke-linecap="round" fill="none"/>
+    <path d="M216 268L296 202" stroke="#2E7D7A" stroke-width="24" stroke-linecap="round" fill="none"/>
+    <!-- joint bolt -->
+    <circle cx="216" cy="268" r="9" fill="#1F5E5C" stroke="#14312F" stroke-width="2"/>
+    <circle cx="219" cy="265" r="2.6" fill="#FFFDF6"/>
+    <!-- rim where the arm enters the base -->
+    <ellipse cx="250" cy="372" rx="14" ry="6" fill="#1F5E5C" opacity="0.7"/>
+  </g>
+
+  <g id="shade" transform="rotate(8 300 180)">
+    <path d="M246 216L262 142C264 134 270 130 278 130H322C330 130 336 134 338 142L354 216C356 224 350 230 342 230H258C250 230 244 224 246 216Z"
+          fill="#2E7D7A" stroke="#14312F" stroke-width="3" stroke-linejoin="round"/>
+    <!-- shadow down the left slope -->
+    <path d="M262 142C264 134 270 130 278 130H287C277 136 271 146 269 158L255 214C253 222 257 228 263 228H258C250 230 244 224 246 216L262 142Z"
+          fill="#1F5E5C"/>
+    <!-- mouth of the shade -->
+    <ellipse cx="300" cy="229" rx="52" ry="9" fill="#14312F" opacity="0.85"/>
+    <ellipse cx="300" cy="227" rx="46" ry="6" fill="#0F2624" opacity="0.55"/>
+    <!-- highlight on the lit slope -->
+    <path d="M312 130H322C330 130 336 134 338 142L352 210C353 217 350 223 344 226C346 219 344 213 342 206L328 142C326 136 320 132 312 130Z"
+          fill="#3FA39B" opacity="0.55"/>
+  </g>
+
+  <g id="face" transform="rotate(8 300 180)">
+    <ellipse cx="283" cy="181" rx="10" ry="11.5" fill="#14312F"/>
+    <ellipse cx="317" cy="181" rx="10" ry="11.5" fill="#14312F"/>
+    <circle cx="287" cy="176" r="3.2" fill="#FFFDF6"/>
+    <circle cx="321" cy="176" r="3.2" fill="#FFFDF6"/>
+    <path d="M289 199C295 208 309 209 315 200" stroke="#14312F" stroke-width="4.5" fill="none" stroke-linecap="round"/>
+    <g fill="#F2917E" opacity="0.55">
+      <ellipse cx="268" cy="194" rx="9" ry="5.5"/>
+      <ellipse cx="332" cy="194" rx="9" ry="5.5"/>
+    </g>
+  </g>
+
+  <g id="details">
+    <!-- pull cord and bead -->
+    <path d="M356 404C370 418 366 438 350 446" stroke="#14312F" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.18" transform="translate(2 3)"/>
+    <path d="M356 404C370 418 366 438 350 446" stroke="#F26B5E" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <circle cx="348" cy="449" r="7" fill="#F26B5E" stroke="#14312F" stroke-width="2"/>
+    <circle cx="350" cy="447" r="2" fill="#FFFDF6" opacity="0.85"/>
+  </g>
+</svg>
