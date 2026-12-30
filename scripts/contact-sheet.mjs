@@ -4,7 +4,7 @@
 import { execFileSync } from 'node:child_process';
 import { mkdtempSync, readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join, resolve, basename } from 'node:path';
+import { join, resolve, basename, dirname } from 'node:path';
 
 const args = process.argv.slice(2);
 const flag = (name, fallback) => {
@@ -32,9 +32,14 @@ function chromeBinary() {
   process.exit(3);
 }
 
+// captions disambiguate: a bare filename when unique, parent/filename when not
+const names = images.map((p) => basename(p));
 const cards = images.map((p) => {
   const data = readFileSync(p).toString('base64');
-  return `<figure><img src="data:image/png;base64,${data}" width="${cell}" height="${cell}"><figcaption>${basename(p)}</figcaption></figure>`;
+  const label = names.filter((n) => n === basename(p)).length > 1
+    ? `${basename(dirname(p))}/${basename(p)}`
+    : basename(p);
+  return `<figure><img src="data:image/png;base64,${data}" width="${cell}" height="${cell}"><figcaption>${label}</figcaption></figure>`;
 }).join('\n');
 
 const html = `<!doctype html><meta charset="utf-8"><style>
