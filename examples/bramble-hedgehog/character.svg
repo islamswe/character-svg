@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="title">
+  <title id="title">Bramble, a round hedgehog character with an amber nose</title>
+  <defs>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#83E0B8"/>
+      <stop offset="100%" stop-color="#5CC79B"/>
+    </linearGradient>
+    <clipPath id="bodyClip">
+      <path d="M168 368C130 322 146 236 222 200C296 166 366 190 398 244C414 268 430 284 452 292C432 306 412 318 396 328C386 366 344 400 296 408C236 416 192 398 168 368Z"/>
+    </clipPath>
+    <radialGradient id="contact" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2B1B12" stop-opacity="0.26"/>
+      <stop offset="70%" stop-color="#2B1B12" stop-opacity="0.1"/>
+      <stop offset="100%" stop-color="#2B1B12" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g id="ground">
+    <rect width="512" height="512" fill="url(#ground)"/>
+  </g>
+
+  <g id="contact-shadow">
+    <ellipse cx="266" cy="420" rx="154" ry="25" fill="url(#contact)"/>
+  </g>
+
+  <g id="quills">
+    <path d="M 95 350 L 116 318 L 86 293 L 116 269 L 96 236 L 133 224 L 125 186 L 163 186 L 168 147 L 204 160 L 221 125 L 251 148 L 278 121 L 300 153 L 334 135 L 344 173 L 382 168 L 380 206 L 417 213 L 148 333 L 143 314 L 142 294 L 144 274 L 149 255 L 157 237 L 168 221 L 182 207 L 198 195 L 215 186 L 234 179 L 253 176 L 273 177 L 293 180 L 311 187 L 329 196 L 344 208 L 357 223 L 368 240 Z" fill="#6B4A33" stroke="#2B1B12" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M 95 350 L 116 318 L 86 293 L 116 269 L 96 236 L 133 224 L 125 186 L 163 186 L 168 147 L 204 160 L 221 125 L 251 148 L 278 121 L 300 153 L 334 135 L 344 173 L 382 168 L 380 206 L 417 213 L 148 333 L 143 314 L 142 294 L 144 274 L 149 255 L 157 237 L 168 221 L 182 207 L 198 195 L 215 186 L 234 179 L 253 176 L 273 177 L 293 180 L 311 187 L 329 196 L 344 208 L 357 223 L 368 240 Z" fill="#543826" opacity="0.5" transform="translate(-7 5)"/>
+    <g stroke="#2B1B12" stroke-width="2.5" stroke-linecap="round" opacity="0.25">
+      <path d="M146 300L174 286"/>
+      <path d="M164 250L194 238"/>
+      <path d="M198 208L226 202"/>
+      <path d="M242 178L268 178"/>
+      <path d="M290 168L314 176"/>
+      <path d="M332 186L354 198"/>
+    </g>
+  </g>
+
+  <g id="body">
+    <path id="bodyShape" d="M168 368C130 322 146 236 222 200C296 166 366 190 398 244C414 268 430 284 452 292C432 306 412 318 396 328C386 366 344 400 296 408C236 416 192 398 168 368Z"
+          fill="#C98B5E" stroke="#2B1B12" stroke-width="3" stroke-linejoin="round"/>
+    <!-- shadow and chest light are clipped to the body so their edges follow its contour -->
+    <g clip-path="url(#bodyClip)">
+      <ellipse cx="176" cy="392" rx="152" ry="126" fill="#9E6239"/>
+      <ellipse cx="346" cy="356" rx="76" ry="52" fill="#E3AC82" opacity="0.6"/>
+    </g>
+    <path d="M300 190C350 196 382 214 398 244C382 224 348 208 304 206Z" fill="#DDA277" opacity="0.6"/>
+  </g>
+
+  <g id="face">
+    <ellipse cx="352" cy="262" rx="15" ry="15.5" fill="#2B1B12"/>
+    <circle cx="358" cy="255" r="4.5" fill="#FFFDF6"/>
+    <circle cx="346" cy="270" r="2" fill="#FFFDF6" opacity="0.55"/>
+    <circle cx="450" cy="292" r="11" fill="#F0B429" stroke="#2B1B12" stroke-width="2.5"/>
+    <circle cx="453" cy="288" r="3.4" fill="#FFFDF6"/>
+    <path d="M402 314C410 326 424 326 432 314" stroke="#2B1B12" stroke-width="5.5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="382" cy="296" rx="18" ry="9" fill="#F09A8E" opacity="0.6"/>
+  </g>
+
+  <g id="feet">
+    <ellipse cx="238" cy="406" rx="27" ry="12" fill="#9E6239" stroke="#2B1B12" stroke-width="2.5"/>
+    <ellipse cx="326" cy="406" rx="27" ry="12" fill="#9E6239" stroke="#2B1B12" stroke-width="2.5"/>
+  </g>
+</svg>
